@@ -7,6 +7,8 @@ from apps.base.views import base_view
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('base/', base_view, name='base'),
+    path('contas/', include('contas.urls')),
+    path('config/', include('config.urls')),
     path('', include('apps.pages.urls'))
 ]
 

@@ -1,10 +1,11 @@
 from django.db import models
 from django.contrib.auth.models import AbstractBaseUser, BaseUserManager, PermissionsMixin
+import re
 
 class MyUserManager(BaseUserManager):
     def create_user(self, email, password=None, **kwargs):
         if not email:
-            raise ValueError('Users must have an email address')
+            raise ValueError('Os usuários devem ter um endereço de e-mail')
         user = self.model(email=self.normalize_email(email), **kwargs)
         user.set_password(password)  # Hash a senha
         user.save(using=self._db)  # Usa o banco de dados correto
@@ -36,3 +37,4 @@ class MyUser(AbstractBaseUser, PermissionsMixin):
 
     def get_short_name(self):
         return self.first_name 
+    
