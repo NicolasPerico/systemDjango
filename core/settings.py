@@ -66,7 +66,7 @@ THIRD_APPS = [ # são as Lib/app que instalamos no projeto
 PROJECT_APPS = [ # são os apps que criamos no projeto
     "apps.base",
     "apps.pages",
-    "apps.config"
+    "apps.config",
 ]
 
 INSTALLED_APPS = DJANGO_APPS + THIRD_APPS + PROJECT_APPS

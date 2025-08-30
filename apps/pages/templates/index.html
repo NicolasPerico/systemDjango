@@ -1,12 +1,14 @@
 {% extends 'base.html' %}
 {% block title %}Pagina 1{% endblock %}
 {% block content %}
-    <div class="container mt-3"> 
-        {% if user.is_authenticated %}
-        <h4>Olá {{user.first_name}} {{user.last_name}}, </h4>
-        <h6>Bem Vindo(a)</h6>
-        {% endif %} 
-
-        <h1>Pagina 1</h1>
-    </div>
+    {% for bloco in blocos %}
+        {% include "components/page1_slide.html" %}
+        {% include "components/page2_banner1.html" %}
+        {% include "components/page3_servicos.html" %}
+        {% include "components/page4_banner2.html" %}
+        {% include "components/page5_especialistas.html" %}
+        {% include "components/page6_banner3.html" %}
+        {% include "components/page7_faq.html" %}
+        {% include "components/page8_contato.html" %}
+    {% endfor %}
 {% endblock %}

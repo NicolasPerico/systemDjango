@@ -21,6 +21,82 @@
     border: none;
 }
 
+/* ===========================
+   Navbar
+=========================== */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    z-index: 1050;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* Logo */
+.navbar-brand img {
+    height: 120px;
+    width: auto;
+}
+
+/* ===========================
+   Carousel
+=========================== */
+.carousel-inner {
+    width: 100%;
+    overflow: hidden; /* evita scroll horizontal */
+}
+
+.carousel-item img {
+    width: 100%;
+    height: auto; /* altura proporcional */
+    object-fit: cover;
+}
+
+.whatsapp-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    background-color: #25d366;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden; /* garante que a imagem não ultrapasse */
+}
+
+.whatsapp-btn img {
+    max-width: 60%;
+    max-height: 60%;
+    object-fit: contain;
+    display: block;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 768px) {
+    .navbar-brand img {
+        display: none;
+    }
+
+    .carousel-item img {
+        min-height: 650px; /* ajuste conforme necessário */
+    }
+
+    .navbar #btn-entrar{
+        display: none;
+    }
+}
+
 @media (min-width: 968px) {
     .bloco {
         padding-left: 250px;
@@ -29,18 +105,18 @@
     /* .collapse:not(.show) {
         display: flex;
     } */
-}
 
-@media (max-width: 968px) {
     .sidebar {
         width: 100%;
-    }
-
-    .navbar-brand {
-        display: none;
     }
 
     footer {
         display: none;
     }
 }
+
+
+
+
+
+
